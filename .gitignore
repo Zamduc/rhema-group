@@ -7,3 +7,5 @@ data/uploads/
 data/tmp/
 .env
 *.log
+.rhema-admin-password.txt
+.rhema-editor-password.txt
