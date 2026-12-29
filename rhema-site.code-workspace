@@ -1,0 +1,11 @@
+{
+  "folders": [
+    {
+      "name": "RHEMA GROUP' — site + espace de gestion",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "window.title": "RHEMA GROUP' — ${activeEditorShort}${separator}${rootName}"
+  }
+}

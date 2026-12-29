@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/rhema.db
+data/rhema.db-*
+data/.jwt-secret
+data/uploads/
+data/tmp/
+.env
+*.log

@@ -1,0 +1,14 @@
+{
+  "name": "RHEMA GROUP'",
+  "short_name": "RHEMA GROUP'",
+  "description": "Nettoyage, assainissement, espaces verts, travaux spéciaux, gestion des déchets et mise à disposition de personnel.",
+  "lang": "fr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9f4",
+  "theme_color": "#0d4222",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

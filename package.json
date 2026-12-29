@@ -1,0 +1,35 @@
+{
+  "name": "rhema-group-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Site internet officiel de RHEMA GROUP' — nettoyage, assainissement, espaces verts, travaux spéciaux, gestion des déchets et mise à disposition de personnel, avec espace d'administration.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c green,cyan \"node --watch server/index.js\" \"vite\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "create-admin": "node server/create-admin.js"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/manrope": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.96.0",
+    "multer": "^2.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "vite": "^8.4.6"
+  }
+}

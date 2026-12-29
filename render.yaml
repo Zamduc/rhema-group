@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: rhema-group
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: true
+      - key: SEED_ADMIN_EMAIL
+        sync: false
+      - key: SEED_ADMIN_PASSWORD
+        generateValue: true
+      - key: SEED_EDITOR_EMAIL
+        sync: false
+      - key: SEED_EDITOR_PASSWORD
+        generateValue: true
